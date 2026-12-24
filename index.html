@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maryeme, goutte et étoile de mer</title>
+<meta name="claude:search" content="Page de présentation en français du prénom Maryeme : ses lettres arabes, son sens discuté (goutte de mer, étoile de la mer, aimée), son histoire, ses variantes dans le monde. Des étoiles animées écrivent le prénom au-dessus de la mer et y tombent quand on les touche.">
+<meta name="description" content="Maryeme, une forme de Maryam. Son sens, son histoire et ses cousines dans le monde, écrits par des étoiles.">
+<meta property="og:title" content="Maryeme, goutte et étoile de mer">
+<meta property="og:description" content="Des étoiles écrivent le prénom. Touchez-les, elles tombent dans la mer.">
+<meta name="theme-color" content="#08303B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308303B'/%3E%3Cpath d='M16 3Q17.500 12 25 14Q17.500 16 16 25Q14.500 16 7 14Q14.500 12 16 3Z' fill='%23FFF6DC'/%3E%3Cpath d='M0 25q4-3 8 0t8 0 8 0 8 0v7H0Z' fill='%230A6C74'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Baloo;src:url(baloo.woff2) format("woff2");font-weight:400 800;font-display:block}
+@font-face{font-family:Baloo;src:url(baloo-arabe.woff2) format("woff2");font-weight:400 800;font-display:block;unicode-range:U+0600-06FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF}
+:root{--night:#08303B;--sea:#0A6C74;--star:#FFF6DC;--shell:#FFB3C1;--grenat:#6B2137;--foam:#C4EFE8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--night);font:18px/1.5 Baloo,"Trebuchet MS",sans-serif;overflow-x:clip}
+section,footer{padding:clamp(64px,10vw,120px) max(20px,calc((100vw - 1080px)/2))}
+h2{font-size:clamp(34px,6vw,58px);line-height:1.02;font-weight:700;margin:0 0 .5em;letter-spacing:-.01em;text-wrap:balance}
+p{max-width:58ch;margin:0 0 1em}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--shell);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--night);color:#fff;min-height:100svh;padding-top:clamp(200px,28vw,330px);display:flex;flex-direction:column;position:relative;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;z-index:1}
+.hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sea{margin-top:auto;position:relative;background:var(--sea);padding:clamp(20px,4vh,40px) max(20px,calc((100vw - 1080px)/2)) clamp(28px,5vh,52px)}
+.sea>svg{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:22px;display:block;fill:var(--sea)}
+.sea>*:not(svg){position:relative;z-index:2;pointer-events:none}
+.lead{font-size:clamp(25px,4vw,38px);line-height:1.1;font-weight:600;max-width:22ch;margin-bottom:.7em}
+.forms{display:flex;flex-wrap:wrap;gap:8px}
+.forms button{pointer-events:auto;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid #fff;background:var(--sea);color:#fff}
+.forms button[aria-pressed=true]{background:var(--shell);border-color:var(--shell);color:var(--night)}
+#note{margin:.7em 0 0;min-height:3em}
+</style>
+<header class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <h1>Maryeme</h1>
+  <div class="sea" id="sea">
+    <svg viewBox="0 0 1200 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14Q50 0 100 14T200 14T300 14T400 14T500 14T600 14T700 14T800 14T900 14T1000 14T1100 14T1200 14V22H0Z"/></svg>
+    <p class="lead">Une goutte de mer, devenue une étoile.</p>
+    <div class="forms" id="forms" role="group" aria-label="Écrire une autre forme du prénom"></div>
+    <p id="note" aria-live="polite"></p>
+  </div>
+</header>
+
+<main>
+<style>
+.sense{background:#fff}
+.sense .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,5vw,64px);margin:0 0 36px}
+.sense svg{display:block;height:clamp(90px,18vw,170px);margin-bottom:12px}
+.sense b{display:block;font-size:clamp(28px,7.4vw,76px);line-height:1;font-weight:800;letter-spacing:-.02em}
+.sense .pair span{display:block;margin-top:8px;font-size:clamp(17px,2.4vw,22px)}
+</style>
+<section class="sense">
+  <h2>Tout tient à une lettre</h2>
+  <div class="pair">
+    <div><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4Q84 48 84 66A34 32 0 0 1 16 66Q16 48 50 4Z" fill="#0A6C74"/></svg><b lang="la">stilla maris</b><span>goutte de mer</span></div>
+    <div><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2Q56 42 98 50Q56 58 50 98Q44 58 2 50Q44 42 50 2Z" fill="#E0607A"/></svg><b lang="la">stella maris</b><span>étoile de la mer</span></div>
+  </div>
+  <p>Vers l’an 390, saint Jérôme explique le nom de Marie par deux mots hébreux, la goutte et la mer. En latin, cela donne «&nbsp;stilla maris&nbsp;». De copie en copie, le i serait devenu un e, et la goutte une étoile.</p>
+  <p>L’origine exacte du prénom reste discutée. Une autre piste, égyptienne, lui donne le sens d’«&nbsp;aimée&nbsp;».</p>
+</section>
+
+<style>
+.word{background:var(--shell);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,5vw,64px);align-items:center}
+.word .ar{font-size:clamp(130px,19vw,215px);line-height:1.15;font-weight:700;text-align:center}
+.word ul{direction:rtl;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin:0 0 24px;padding:0;text-align:center}
+.word li b{display:block;font-size:clamp(44px,7vw,68px);line-height:1.5;font-weight:600}
+.word li span{font-weight:600}
+@media(max-width:760px){.word{grid-template-columns:minmax(0,1fr)}.word .ar{font-size:min(34vw,220px);order:-1;margin-top:-40px}}
+</style>
+<section class="word">
+  <div>
+    <h2>Quatre lettres, la même au début et à la fin</h2>
+    <ul id="letters"></ul>
+    <p>En arabe, le prénom se lit de droite à gauche et n’écrit pas ses voyelles brèves. Chacun les entend à sa façon : c’est pour cela qu’on trouve Maryam, Meriem ou Maryeme pour un seul et même mot.</p>
+  </div>
+  <div class="ar" lang="ar" dir="rtl">مريم</div>
+</section>
+
+<style>
+.story{background:var(--grenat);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,6vw,80px);align-items:end;padding-bottom:0}
+.story .txt{padding-bottom:clamp(56px,9vw,110px)}
+.story svg{display:block;width:100%;height:auto}
+@media(max-width:760px){.story{grid-template-columns:minmax(0,1fr)}.story .txt{padding-bottom:0}}
+</style>
+<section class="story">
+  <div class="txt">
+    <h2>Un palmier, des dattes et une sourate à son nom</h2>
+    <p>Dans le Coran, Maryam est la mère de Issa, Jésus. C’est la seule femme que le texte appelle par son nom, et la sourate 19 s’intitule Maryam.</p>
+    <p>On l’y voit seule, au pied d’un palmier, au moment de donner naissance. Une voix lui dit de secouer le tronc, et des dattes fraîches tombent vers elle.</p>
+    <p>Bien avant, la Bible hébraïque donne ce prénom à Miriam, la sœur de Moïse. Les Évangiles le donnent à Marie.</p>
+  </div>
+  <svg id="palm" viewBox="0 0 500 520" role="img" aria-label="Un palmier chargé de dattes, dont quelques-unes tombent"></svg>
+</section>
+
+<style>
+.world{background:var(--foam)}
+.world ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(145px,100%),1fr));gap:28px 20px}
+.world b{display:block;font-size:clamp(28px,4vw,38px);line-height:1.05;font-weight:700}
+</style>
+<section class="world">
+  <h2>Ses cousines dans le monde</h2>
+  <ul id="world"></ul>
+</section>
+
+<style>
+.known{background:#fff}
+.known dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:clamp(16px,4vw,48px)}
+.known dt,.known dd{margin:0;padding:18px 0;border-top:2px solid var(--night)}
+.known dt{font-size:clamp(22px,3.6vw,34px);line-height:1.1;font-weight:700}
+</style>
+<section class="known">
+  <h2>Elles portent le même prénom</h2>
+  <dl id="known"></dl>
+</section>
+</main>
+
+<style>
+footer{background:var(--night);color:#fff}
+footer .big{font-size:clamp(56px,15vw,160px);font-weight:800;line-height:.95;letter-spacing:-.02em;color:var(--shell);margin:0 0 .2em;max-width:none}
+footer small{display:block;margin-top:56px;font-size:15px;color:var(--foam)}
+footer a{color:inherit}
+</style>
+<footer>
+  <h2>Sa fête</h2>
+  <p class="big">15 août</p>
+  <p>Maryeme n’a pas de jour à elle dans le calendrier français. On peut lui emprunter celui des Marie.</p>
+  <p id="days"></p>
+  <small>Sens du prénom : <a href="https://en.wikipedia.org/wiki/Miriam_(given_name)">Wikipédia</a> et <a href="https://www.newadvent.org/cathen/15464a.htm">Catholic Encyclopedia</a>. Récit du palmier : <a href="https://quran.com/fr/19/23-26">Coran, 19, 23 à 26</a>.</small>
+</footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const FORMS = [
+  ['Maryeme', 'Une graphie francophone de Maryam. Touchez les étoiles : elles tombent.'],
+  ['Maryam', 'La forme arabe classique, celle du Coran.'],
+  ['Mariem', 'Très courante en Afrique du Nord.'],
+  ['Meryem', 'La forme turque.'],
+  ['Mariama', 'En Afrique de l’Ouest.'],
+  ['Myriam', 'La forme venue de l’hébreu, bien connue en France.']
+];
+const LETTERS = [['م', 'M'], ['ر', 'R'], ['ي', 'Y'], ['م', 'M']];
+const WORLD = [['Marie', 'français'], ['Miriam', 'hébreu'], ['Maria', 'italien, portugais'], ['María', 'espagnol'], ['Mary', 'anglais'], ['Məryəm', 'azéri'], ['Mariam', 'arabe, arménien'], ['Miren', 'basque'], ['Mair', 'gallois'], ['Mele', 'samoan'], ['Marusya', 'ukrainien'], ['Maryam', 'persan, ourdou']];
+const KNOWN = [
+  ['Maryam Mirzakhani', 'Mathématicienne iranienne, première femme à recevoir la médaille Fields, en 2014.'],
+  ['Miriam Makeba', 'Chanteuse sud-africaine, la voix de « Pata Pata ».'],
+  ['Mariama Bâ', 'Romancière sénégalaise, autrice d’« Une si longue lettre ».'],
+  ['Mariem Hassan', 'Grande voix de la musique sahraouie.'],
+  ['Meryem Uzerli', 'Actrice germano-turque, Hürrem dans la série « Le Siècle magnifique ».']
+];
+$('letters').innerHTML = LETTERS.map(([h, s]) => `<li><b lang="ar">${h}</b><span dir="ltr">${s}</span></li>`).join('');
+$('world').innerHTML = WORLD.map(([n, l]) => `<li><b>${n}</b>${l}</li>`).join('');
+$('known').innerHTML = KNOWN.map(([n, d]) => `<dt>${n}</dt><dd>${d}</dd>`).join('').replaceAll('« ', '«\u00a0').replaceAll(' »', '\u00a0»');
+
+// Palmier et dattes
+{
+  const tips = [[-205, 70], [-190, -20], [-135, -95], [-50, -135], [50, -135], [135, -95], [190, -20], [205, 70]];
+  const fronds = tips.map(([x, y]) => {
+    const cx = x * .55, cy = Math.min(y, 0) - 62;
+    return `<path d="M250 165Q${250 + cx} ${165 + cy} ${250 + x} ${165 + y}Q${250 + cx * .75} ${165 + cy * .35} 250 165Z"/>`;
+  }).join('');
+  const rings = Array.from({length: 11}, (_, i) => `<path d="M${238 - i * .8} ${200 + i * 29}q14 9 ${28 + i * 1.6} 0"/>`).join('');
+  const date = (x, y, r = 0) => `<ellipse cx="${x}" cy="${y}" rx="8" ry="12" transform="rotate(${r} ${x} ${y})"/>`;
+  const bunch = [[196, 196], [212, 190], [204, 214], [188, 216], [218, 212], [206, 236], [286, 190], [302, 196], [294, 214], [280, 212], [310, 216], [296, 236]];
+  const falling = [[178, 300, 20], [332, 285, -25], [150, 380, 50], [352, 372, 15], [196, 432, -30], [318, 446, 60], [120, 500, 85], [170, 504, 95], [338, 503, 88], [392, 501, 80]];
+  $('palm').innerHTML = `<path d="M237 165Q246 340 224 520H288Q262 340 263 165Z" fill="#FFB3C1"/>
+<g fill="none" stroke="#6B2137" stroke-width="4">${rings}</g>
+<g fill="none" stroke="#FFB3C1" stroke-width="4"><path d="M246 172Q210 168 204 200M254 172Q290 168 296 200"/></g>
+<g fill="#C4EFE8">${fronds}</g>
+<g fill="#F2A23A">${bunch.map(d => date(...d)).join('')}${falling.map(d => date(...d)).join('')}</g>`;
+}
+
+// Jours avant la fête
+{
+  const n = new Date(), today = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  let f = new Date(n.getFullYear(), 7, 15);
+  if (f < today) f = new Date(n.getFullYear() + 1, 7, 15);
+  const d = Math.round((f - today) / 864e5);
+  $('days').textContent = d === 0 ? 'C’est aujourd’hui. Bonne fête, Maryeme !' : `C’est dans ${d} jour${d > 1 ? 's' : ''}.`;
+}
+
+// Étoiles
+const cv = $('sky'), ctx = cv.getContext('2d');
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W = 0, H = 0, D = 1, size = 6, sea = 0, stars = [], far = [], rings = [], word = FORMS[0][0], raf = 0, seen = true, last = 0;
+let sprites = [];
+
+function makeSprites() {
+  sprites = ['#FFF6DC', '#FFFFFF', '#FFB3C1'].map(col => {
+    const s = size * D * .82, c = document.createElement('canvas');
+    c.width = c.height = Math.ceil(s * 2.2);
+    const g = c.getContext('2d'), k = s * .2;
+    g.translate(c.width / 2, c.height / 2);
+    g.fillStyle = col;
+    g.beginPath(); g.moveTo(0, -s);
+    g.quadraticCurveTo(k, -k, s, 0); g.quadraticCurveTo(k, k, 0, s);
+    g.quadraticCurveTo(-k, k, -s, 0); g.quadraticCurveTo(-k, -k, 0, -s);
+    g.fill();
+    return c;
+  });
+}
+
+function targets(t) {
+  const c = document.createElement('canvas'); c.width = Math.ceil(W); c.height = Math.ceil(H);
+  const g = c.getContext('2d', {willReadFrequently: true});
+  const face = px => `800 ${px}px Baloo,"Trebuchet MS",sans-serif`;
+  g.font = face(100);
+  const px = Math.min(100 * Math.min(W - 32, 1180) / g.measureText(t).width, sea * .85);
+  g.font = face(px); g.textAlign = 'center';
+  g.fillText(t, W / 2, sea * .47 + px * .24);
+  const a = g.getImageData(0, 0, c.width, c.height).data, out = [], step = size;
+  let row = 0;
+  for (let y = 0; y < H; y += step * .87, row++)
+    for (let x = row % 2 ? step / 2 : 0; x < W; x += step)
+      if (a[(Math.floor(y) * c.width + Math.floor(x)) * 4 + 3] > 120) out.push([x, y]);
+  for (let i = out.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [out[i], out[j]] = [out[j], out[i]]; }
+  return out;
+}
+
+const born = () => ({x: Math.random() * W, y: Math.random() * sea, vx: 0, vy: 0, p: Math.random() * 6.28,
+  s: Math.random() < .14 ? 2 : Math.random() < .5 ? 1 : 0, k: .008 + Math.random() * .014, fall: 0, wait: 0});
+
+function assign() {
+  sea = $('sea').offsetTop;
+  const t = targets(word);
+  while (stars.length < t.length) {
+    const b = born(), from = stars.length && stars[Math.random() * stars.length | 0];
+    if (from) { b.x = from.x; b.y = from.y; }
+    stars.push(b);
+  }
+  stars.length = t.length;
+  stars.forEach((b, i) => { [b.tx, b.ty] = t[i]; if (still) { b.x = b.tx; b.y = b.ty; } });
+  if (still) draw(0);
+}
+
+function draw(t) {
+  const dt = Math.min((t - last) / 16.7, 2.5) || 1; last = t;
+  ctx.setTransform(D, 0, 0, D, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = '#C4EFE8';
+  for (const f of far) { ctx.globalAlpha = still ? .5 : .3 + .3 * Math.sin(t / 900 + f.p); ctx.fillRect(f.x, f.y, f.r, f.r); }
+  ctx.strokeStyle = '#C4EFE8'; ctx.lineWidth = 1.5;
+  rings = rings.filter(r => (r.a -= .022 * dt) > 0);
+  for (const r of rings) { ctx.globalAlpha = r.a; ctx.beginPath(); ctx.ellipse(r.x, r.y, (1 - r.a) * 26 + 2, (1 - r.a) * 7 + 1, 0, 0, 7); ctx.stroke(); }
+  for (const b of stars) {
+    if (!still) {
+      if (b.wait > 0) { b.wait -= dt; }
+      else if (b.fall === 1) {
+        b.vy += .32 * dt; b.x += b.vx * dt; b.y += b.vy * dt;
+        if (b.y > sea + b.deep) { if (rings.length < 90) rings.push({x: b.x, y: sea + b.deep, a: .9}); b.fall = 2; b.wait = 25 + Math.random() * 60; b.vx = b.vy = 0; }
+        if (b.y < 0) b.vy = Math.max(b.vy, 0);
+      } else {
+        b.fall = 0;
+        b.vx += (b.tx - b.x) * b.k * dt; b.vy += (b.ty - b.y) * b.k * dt;
+        const m = Math.pow(.86, dt); b.vx *= m; b.vy *= m; b.x += b.vx * dt; b.y += b.vy * dt;
+      }
+    }
+    if (b.fall === 2 && b.wait > 0) continue;
+    ctx.globalAlpha = still ? 1 : .8 + .2 * Math.sin(t / 420 + b.p);
+    const im = sprites[b.s], w = im.width / D;
+    ctx.drawImage(im, b.x - w / 2, b.y - w / 2, w, w);
+  }
+  ctx.globalAlpha = 1;
+}
+function loop(t) { raf = 0; draw(t); if (seen && !still) raf = requestAnimationFrame(loop); }
+function wake() { if (!raf && !still && seen) { last = performance.now(); raf = requestAnimationFrame(loop); } }
+
+function resize() {
+  const r = cv.getBoundingClientRect();
+  if (r.width === W && Math.abs(r.height - H) < 2) return;
+  const first = !W;
+  W = r.width; H = r.height; D = Math.min(devicePixelRatio || 1, 2);
+  cv.width = W * D; cv.height = H * D;
+  size = Math.max(4.4, Math.min(W / 82, 11));
+  sea = $('sea').offsetTop;
+  makeSprites();
+  far = Array.from({length: Math.round(W * sea / 5200)}, () => ({x: Math.random() * W, y: Math.random() * (sea - 30), r: 1 + Math.random() * 1.6, p: Math.random() * 6.28}));
+  if (first) stars = targets(word).map(born);
+  assign(); wake();
+}
+
+cv.addEventListener('pointerdown', e => {
+  if (still) return;
+  const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, R = Math.max(120, W * .3);
+  for (const b of stars) {
+    const d = Math.hypot(b.x - x, b.y - y);
+    if (b.fall || d > R) continue;
+    b.fall = 1; b.wait = d / R * 22 + Math.random() * 8; b.deep = 4 + Math.random() * 22;
+    b.vx = (Math.random() - .5) * 2.4; b.vy = -Math.random() * 3;
+  }
+});
+
+$('forms').innerHTML = FORMS.map(([f], i) => `<button type="button" aria-pressed="${!i}">${f}</button>`).join('');
+$('note').textContent = FORMS[0][1];
+[...$('forms').children].forEach((b, i, all) => b.addEventListener('click', () => {
+  all.forEach(o => o.setAttribute('aria-pressed', o === b));
+  word = FORMS[i][0]; $('note').textContent = FORMS[i][1]; assign();
+}));
+
+const start = () => {
+  new ResizeObserver(resize).observe(cv);
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; wake(); }).observe(cv);
+};
+Promise.race([document.fonts.load('800 100px Baloo', 'Maryeme'), new Promise(r => setTimeout(r, 2500))]).then(start, start);
+}
+</script>
+</body>
+</html>
